@@ -8,10 +8,6 @@ data/processed/*
 # Copias de seguridad manuales de los notebooks
 notebooks/_backup/
 
-# Contexto privado de trabajo con Claude Code
-CLAUDE.md
-.claude/
-
 # Jupyter
 .ipynb_checkpoints/
 
