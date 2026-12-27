@@ -17,8 +17,8 @@ con su tabla de códigos `IDS_mapping.csv` · clasificación de diagnósticos po
 
 Limpieza, análisis exploratorio y preparación de **101.766 ingresos hospitalarios de pacientes
 diabéticos** (130 hospitales de EE. UU., 1999-2008) para predecir quién **reingresa en menos de 30
-días**. El proyecto termina con los conjuntos `train` y `test` listos para modelar; el modelado es un
-proyecto aparte.
+días**. El proyecto termina con los conjuntos `train` y `test` listos para modelar; el modelado continúa
+en [readmision_diabetes_model](https://github.com/diieeguiitooo/readmision_diabetes_model).
 
 La readmisión en menos de 30 días es un indicador habitual de calidad asistencial y, en EE. UU., motivo
 de penalizaciones económicas a los hospitales
